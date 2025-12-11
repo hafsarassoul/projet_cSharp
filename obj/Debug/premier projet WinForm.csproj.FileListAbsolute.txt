@@ -1,0 +1,11 @@
+C:\Users\Admin\Desktop\L3GL 2025 2026 ISIKM\C#\premier projet WinForm\premier projet WinForm\bin\Debug\premier projet WinForm.exe.config
+C:\Users\Admin\Desktop\L3GL 2025 2026 ISIKM\C#\premier projet WinForm\premier projet WinForm\bin\Debug\premier projet WinForm.exe
+C:\Users\Admin\Desktop\L3GL 2025 2026 ISIKM\C#\premier projet WinForm\premier projet WinForm\bin\Debug\premier projet WinForm.pdb
+C:\Users\Admin\Desktop\L3GL 2025 2026 ISIKM\C#\premier projet WinForm\premier projet WinForm\obj\Debug\premier projet WinForm.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\L3GL 2025 2026 ISIKM\C#\premier projet WinForm\premier projet WinForm\obj\Debug\premier_projet_WinForm.Properties.Resources.resources
+C:\Users\Admin\Desktop\L3GL 2025 2026 ISIKM\C#\premier projet WinForm\premier projet WinForm\obj\Debug\premier projet WinForm.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\L3GL 2025 2026 ISIKM\C#\premier projet WinForm\premier projet WinForm\obj\Debug\premier projet WinForm.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\L3GL 2025 2026 ISIKM\C#\premier projet WinForm\premier projet WinForm\obj\Debug\premier projet WinForm.exe
+C:\Users\Admin\Desktop\L3GL 2025 2026 ISIKM\C#\premier projet WinForm\premier projet WinForm\obj\Debug\premier projet WinForm.pdb
+C:\Users\Admin\Desktop\L3GL 2025 2026 ISIKM\C#\premier projet WinForm\premier projet WinForm\obj\Debug\premier projet WinForm.exe.config
+C:\Users\Admin\Desktop\L3GL 2025 2026 ISIKM\C#\premier projet WinForm\premier projet WinForm\obj\Debug\premier_projet_WinForm.Form1.resources
